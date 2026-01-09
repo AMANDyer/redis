@@ -1,0 +1,7 @@
+uv venv
+.venv\Scripts\activate
+uv pip install redis
+docker desktop ---> on
+docker run -d -p 6379:6379 --name redis redis
+docker exec -it redis redis-cli
+docker ps
